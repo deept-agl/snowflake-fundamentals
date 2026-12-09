@@ -1,0 +1,6 @@
+.DS_Store
+Thumbs.db
+*.log
+target/
+dbt_packages/
+logs/
